@@ -1,0 +1,10 @@
+build/
+__pycache__/
+.DS_Store
+*.mkv
+*.nut
+*.mov
+*.mp4
+*.log
+/probe
+REFERENCES/
